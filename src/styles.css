@@ -1,0 +1,110 @@
+:root {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+[data-theme='white'] {
+  --bg-color: #ffffff;
+  --text-color: #0f172a;
+  --panel-color: #f6f7fb;
+  --button-color: #0b6ae0;
+  --button-hover: #0a5ac0;
+  --badge-bg: rgba(11, 106, 224, 0.12);
+  --badge-text: #0b6ae0;
+}
+
+[data-theme='black'] {
+  --bg-color: #0b0d12;
+  --text-color: #f8fafc;
+  --panel-color: #131722;
+  --button-color: #4dabf7;
+  --button-hover: #4094de;
+  --badge-bg: rgba(77, 171, 247, 0.15);
+  --badge-text: #e2f1ff;
+}
+
+[data-theme='blue'] {
+  --bg-color: #0b6ae0;
+  --text-color: #eaf3ff;
+  --panel-color: #0f4fa8;
+  --button-color: #f8fafc;
+  --button-hover: #e4ecf8;
+  --badge-bg: rgba(248, 250, 252, 0.2);
+  --badge-text: #ffffff;
+}
+
+main.app {
+  background: var(--panel-color);
+  padding: 2.75rem 3.25rem;
+  border-radius: 18px;
+  width: min(640px, 92vw);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2.6rem;
+}
+
+.lead {
+  margin: 0 0 2rem;
+  font-size: 1.05rem;
+  opacity: 0.92;
+}
+
+.toggle {
+  font-size: 1rem;
+  padding: 0.9rem 1.5rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: var(--button-color);
+  color: var(--bg-color);
+  font-weight: 600;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.toggle:hover {
+  background: var(--button-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.2);
+}
+
+.toggle:active {
+  transform: translateY(1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
